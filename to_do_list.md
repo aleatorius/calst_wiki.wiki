@@ -10,7 +10,7 @@ Decided on:
 
 12.10.2021:
 
-**Meeting of Jacques and Dmitry:**
+**Meeting of Jacques and Dmitry (and Dmitry and Keivan earlier the same day:**
 
 Decided on:
 
