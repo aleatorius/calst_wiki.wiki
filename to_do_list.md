@@ -3,5 +3,5 @@
 Agenda:
 
 1. Keivan to share local copy, README, installation details/tutorial
-2. Dmitry to install and to play with a local copy and evaluate whether objectives are doable
+2. Dmitry to install and to play with a local copy and evaluate whether objectives are doable [here](https://github.com/aleatorius/calst_wiki/wiki/local)
 3. Jacques to document objectives for the next months (Spanish-Greek) [here](1st_month_objectives)
