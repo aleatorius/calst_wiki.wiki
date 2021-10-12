@@ -3,8 +3,8 @@
 Agenda
 
 1. Keivan to show Dmitry CALST server and to introduce to routines (done on 12.10.2021)
-2. Jacques and Kevan to talk to IT department about SSL certificate issue
-3. Jacqyes and Dmitry to meet on 12.10.2021 (done on 12.10.2021)
+2. Jacques and Keivan to talk to IT department about SSL certificate issue
+3. Jacques and Dmitry to meet on 12.10.2021 (done on 12.10.2021)
 
 12.10.2021:
 
