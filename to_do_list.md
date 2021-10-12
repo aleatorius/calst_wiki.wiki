@@ -1,6 +1,6 @@
 08.10.2021
 
-** The first meeting **
+**The first meeting**
 Agenda
 
 1. Keivan to show Dmitry CALST server and to introduce to routines (done on 12.10.2021)
