@@ -4,9 +4,9 @@
 
 Decided on:
 
-1. Keivan to show Dmitry CALST server and to introduce to routines (done on 12.10.2021)
+1. Keivan to show Dmitry CALST server and to introduce to routines _(done on 12.10.2021)_
 2. Jacques and Keivan to talk to IT department about SSL certificate issue
-3. Jacques and Dmitry to meet on 12.10.2021 (done on 12.10.2021)
+3. Jacques and Dmitry to meet on 12.10.2021 _(done on 12.10.2021)_
 
 12.10.2021:
 
@@ -17,3 +17,4 @@ Decided on:
 1. Keivan to share local copy, README, installation details/tutorial
 2. Dmitry to install and to play with a local copy and evaluate whether objectives are doable [here](https://github.com/aleatorius/calst_wiki/wiki/local)
 3. Jacques to document objectives for the next month (Spanish-Greek) [here](1st_month_objectives)
+4. Dmitry to create a collaborative knowledge exchange and documentation platform _(in process)_
