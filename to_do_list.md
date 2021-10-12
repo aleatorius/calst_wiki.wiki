@@ -8,6 +8,8 @@ Agenda
 
 12.10.2021:
 
+**Meeting of Jacques and Dmitry:**
+
 Agenda:
 
 1. Keivan to share local copy, README, installation details/tutorial
