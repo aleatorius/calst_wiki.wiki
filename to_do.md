@@ -4,3 +4,4 @@ Agenda:
 
 1. Keivan to share local copy, README, installation details/tutorial
 2. Dmitry to install and play with a local copy and evaluate whether it is doable
+3. Jaques to document objectives for the next months (Spanish-Greek) [here](1st_month_objectives)
