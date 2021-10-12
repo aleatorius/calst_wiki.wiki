@@ -1,7 +1,8 @@
 08.10.2021
 
 **The first meeting**
-Agenda
+
+Decided on:
 
 1. Keivan to show Dmitry CALST server and to introduce to routines (done on 12.10.2021)
 2. Jacques and Keivan to talk to IT department about SSL certificate issue
@@ -11,7 +12,7 @@ Agenda
 
 **Meeting of Jacques and Dmitry:**
 
-Agenda:
+Decided on:
 
 1. Keivan to share local copy, README, installation details/tutorial
 2. Dmitry to install and to play with a local copy and evaluate whether objectives are doable [here](https://github.com/aleatorius/calst_wiki/wiki/local)
