@@ -18,3 +18,4 @@ Decided on:
 2. Dmitry to install and to play with a local copy and evaluate whether objectives are doable [here](https://github.com/aleatorius/calst_wiki/wiki/local)
 3. Jacques to document objectives for the next month (Spanish-Greek) [here](1st_month_objectives)
 4. Dmitry to create a collaborative knowledge exchange and documentation platform _(in process)_
+5. Jacques to get CAP transcription to CALST transcription (Dmitry' comment -- discuss with Inna the possibility of outputting the transcriptions in a more suitable format)
