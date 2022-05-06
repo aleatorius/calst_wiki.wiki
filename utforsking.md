@@ -10,7 +10,7 @@ where Name = 'Italian'
 
 dbo.Words: Vokabulardel
 
-select Text, Id, UserId, Sex from [dbo].[Narrators]
+SELECT * FROM [dbo].[Narrators] gir følgende resultat:
 
 <img width="1051" alt="image" src="https://user-images.githubusercontent.com/102365501/167104682-66c2d0a6-407d-45da-a815-9c15c4bf0180.png">
 <img width="1051" alt="image" src="https://user-images.githubusercontent.com/102365501/167104877-9f050735-4005-432c-9f96-08bb2736fd3a.png">
