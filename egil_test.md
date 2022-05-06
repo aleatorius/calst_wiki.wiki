@@ -1,6 +1,6 @@
-# test page
+# easyRights
 
-* test 1
-* teest 2
+## Implementering av italiensk
 
-[child](child)
+1 [Noen verdier og Id-er til å begynne med](utforsking)
+
