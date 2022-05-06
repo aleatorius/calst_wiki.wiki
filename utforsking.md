@@ -1,4 +1,4 @@
-SQL-kommandoer til easyRights
+## SQL-kommandoer til easyRights
 
 select id from [dbo].[Languages]
 where Name = 'Spanish'
