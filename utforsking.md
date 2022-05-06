@@ -25,3 +25,6 @@ SELECT * FROM [dbo].[Properties]:
 <img width="1051" alt="image" src="https://user-images.githubusercontent.com/102365501/167112610-e51ca135-3d15-4722-b6e9-30817aa0e11c.png">
 <img width="1051" alt="image" src="https://user-images.githubusercontent.com/102365501/167112940-2d3bd864-35a8-4742-9b55-a3148fc15339.png">
 
+Her begynner kontrastivdelen:
+<img width="1089" alt="image" src="https://user-images.githubusercontent.com/102365501/167119994-8f580ed0-eae9-4830-b020-092605a0ba18.png">
+
