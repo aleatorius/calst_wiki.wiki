@@ -9,3 +9,9 @@
 
 https://docs.python.org/3/whatsnew/2.5.html?highlight=fetchall
 
+#STEG 1:
+INSERT dbo.Narrators (Id, Sex, UserId, Age, Text, Verified)
+  VALUES (18, 1, 'Italian', 30, 'AP_Empoli', 0)
+
+INSERT dbo.Narrators (Id, Sex, UserId, Age, Text, Verified)
+  VALUES (19, 1, 'Italian', 30, 'AP_Sardegna', 0)
