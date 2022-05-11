@@ -14,4 +14,4 @@ INSERT dbo.Narrators (Id, Sex, UserId, Age, Text, Verified)
   VALUES (18, 1, 'Italian', 30, 'AP_Empoli', 0)
 
 INSERT dbo.Narrators (Id, Sex, UserId, Age, Text, Verified)
-  VALUES (19, 1, 'Italian', 30, 'AP_Sardegna', 0)
+  VALUES (19, 0, 'Italian', 30, 'AP_Sardegna', 0)
