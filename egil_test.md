@@ -15,3 +15,6 @@ INSERT dbo.Narrators (Id, Sex, UserId, Age, Text, Verified)
 
 INSERT dbo.Narrators (Id, Sex, UserId, Age, Text, Verified)
   VALUES (19, 0, 'Italian', 30, 'AP_Sardegna', 0)
+
+
+dbo.Wrtappers: Nivåer (Beginner, Intermediate, Advanced) har samme WrapperId; Lessons har samme WrapperId.
