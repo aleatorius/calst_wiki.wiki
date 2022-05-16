@@ -18,3 +18,5 @@ INSERT dbo.Narrators (Id, Sex, UserId, Age, Text, Verified)
 
 
 dbo.Wrtappers: Nivåer (Beginner, Intermediate, Advanced) har samme WrapperId; Lessons har samme WrapperId.
+
+
