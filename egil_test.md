@@ -2,6 +2,9 @@
 
 ## Implementering av italiensk
 
+Exercise_Id og ExerciseId ser ut til å ha samme fordeling av verdier.
+Wrapper_Id og WrapperId ser ut til å ha samme fordeling av verdier.
+
 [1) Noen verdier og Id-er til å begynne med](utforsking)
 
 [2) SQL i Python](SQL i Python)
