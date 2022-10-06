@@ -17,11 +17,6 @@ C:\Source\Repos\CalstEnglish\Calst\Infrastructure\ViewModels\ExerciseSelectorVie
 
 
 
-nonword case:
-C:\Source\Repos\CalstEnglish\Calst\Controllers\ExercisesController.cs
-![image](https://user-images.githubusercontent.com/4352295/194341930-3c9470ee-c4e6-4c9f-b824-50b1b5a7f062.png)
-
-
 
 
 
@@ -29,6 +24,13 @@ C:\Source\Repos\CalstEnglish\Calst\Controllers\ExercisesController.cs
 
 confusion box initialization:
 ![image](https://user-images.githubusercontent.com/4352295/194333505-3cf36622-46cc-46b1-ac6f-e304342cedd5.png)
+
+
+nonword case:
+C:\Source\Repos\CalstEnglish\Calst\Controllers\ExercisesController.cs
+![image](https://user-images.githubusercontent.com/4352295/194341930-3c9470ee-c4e6-4c9f-b824-50b1b5a7f062.png)
+
+
 
 
 ```
