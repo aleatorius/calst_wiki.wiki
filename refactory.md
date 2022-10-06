@@ -2,7 +2,8 @@ extract name of the property.
 
 Exercise.cs, 28 line
 ```Property type = Properties.FirstOrDefault(m => m.Key == "Type");
-			if (type !=null && type.Value == "MinimalPair" && sounds != null)```
+			if (type !=null && type.Value == "MinimalPair" && sounds != null)
+```
 
 ![image](https://user-images.githubusercontent.com/4352295/194287864-59001c92-d2e1-4cc9-9210-5d345437e687.png)
 
