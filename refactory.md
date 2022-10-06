@@ -1,0 +1,9 @@
+extract name of the property. 
+
+Exercise.cs, 28 line
+```Property type = Properties.FirstOrDefault(m => m.Key == "Type");
+			if (type !=null && type.Value == "MinimalPair" && sounds != null)```
+
+![image](https://user-images.githubusercontent.com/4352295/194287864-59001c92-d2e1-4cc9-9210-5d345437e687.png)
+
+![image](https://user-images.githubusercontent.com/4352295/194287935-62a7de3f-7a53-48fb-b364-7ae8eb41356d.png)
