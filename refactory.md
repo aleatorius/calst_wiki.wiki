@@ -9,3 +9,12 @@ Property type = Properties.FirstOrDefault(m => m.Key == "Type");
 ![image](https://user-images.githubusercontent.com/4352295/194287864-59001c92-d2e1-4cc9-9210-5d345437e687.png)
 
 ![image](https://user-images.githubusercontent.com/4352295/194287935-62a7de3f-7a53-48fb-b364-7ae8eb41356d.png)
+
+
+C:\Source\Repos\CalstEnglish\Calst\Infrastructure\ViewModels\ExerciseSelectorViewModel.cs
+
+![image](https://user-images.githubusercontent.com/4352295/194330969-09defdc7-05f8-4a7e-a05c-d108d624be31.png)
+
+
+
+
