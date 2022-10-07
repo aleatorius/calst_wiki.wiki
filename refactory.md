@@ -38,4 +38,37 @@ C:\Source\Repos\CalstEnglish\Calst\Controllers\ExercisesController.cs
 							cgmp.type = "MP";
 							trials = cgmp.GetTrialsMP(exercise.ConfusionBoxes.Where(m => m.DialectId == dialectId).ToList(), dialect.Name);
 						}
+
 ```
+
+C:\Source\Repos\CalstEnglish\Calst\Infrastructure\Renderers\CalstVocabularyRenderer.cs
+
+```
+public class CalstSpeakerSwingContrastsMinimalPairs : CalstRenderer
+***
+					// Non words
+					if (trialConfBox.Transcriptions.Count == 1)
+					{
+
+						CalstExerciseWord _nonword = new CalstExerciseWord();
+						string confBoxStringId = trialConfBox.Id + "";
+						Property _prop_nonword = db.Properties.FirstOrDefault(m => m.Description == confBoxStringId && m.Key == "PairWord");
+						if (_prop_nonword != null)
+						{
+							_nonword.Text = _prop_nonword.Value;
+							_nonword.WordID = -1;
+							Words.Add(_nonword);
+						}
+						Property _prop_nonword_translation = db.Properties.FirstOrDefault(m => m.Description == confBoxStringId && m.Key == "PairWordTranslation");
+						if (_prop_nonword_translation != null)
+						{
+							_nonword.Translation = _prop_nonword_translation.Value;
+						}
+					}
+
+				}
+```
+
+![image](https://user-images.githubusercontent.com/4352295/194557978-01788ee8-f7f6-49d5-a6ab-ad43e87895cb.png)
+
+
